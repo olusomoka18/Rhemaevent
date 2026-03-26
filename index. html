@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My First Page</title>
+  </head>
+  <body>
+    <h1>Hello from Temitope!</h1>
+    <p>Hello, this is my first HTML line in Codespaces!</p>
+  </body>
+</html>
+
+The most basic “one line of HTML” is this part:
+
+<p>Hello, this is my first HTML line in Codespaces!</p>
+
